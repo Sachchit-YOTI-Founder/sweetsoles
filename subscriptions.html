@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+    <!-- Title -->
+    <title>SweetSoles</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="new-img/logo-n.jpg">
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles for the page */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            padding: 20px;
+        }
+        .coffee-card {
+            width: 200px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .coffee-card:hover {
+            transform: scale(1.05);
+        }
+        .coffee-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .coffee-card .details {
+            padding: 15px;
+        }
+        .coffee-card .name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+        .coffee-card .price {
+            font-size: 16px;
+            color: #f39c12;
+            margin: 10px 0;
+        }
+        .coffee-card .buy-button {
+            background-color: #f39c12;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        .coffee-card .buy-button:hover {
+            background-color: #e67e22;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+        }
+        .modal .close {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 30px;
+            color: #aaa;
+            cursor: pointer;
+        }
+        .modal .close:hover {
+            color: black;
+        }
+    </style>
+
+    <style>        
+    .stat {
+        margin-bottom: 20px;
+        padding: 15px;
+        background-color: #F3E5F5;
+        border-left: 5px solid #6D4C41;
+        border-radius: 4px;
+    }
+
+    .stat .label {
+        font-weight: bold;
+        color: #5D4037;
+    }
+
+    .stat .value {
+        font-size: 1.2em;
+        color: #6D4C41;
+    }
+</style>
+
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader d-flex align-items-center justify-content-center">
+        <div class="preloader-circle"></div>
+        <div class="preloader-img">
+            <img src="img/core-img/sun.png" alt="">
+        </div>
+    </div>
+
+    <!-- ##### Header Area Start ##### -->
+    <header class="header-area">
+
+        <!-- ***** Top Header Area ***** -->
+        <div class="top-header-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="top-header-content d-flex align-items-center justify-content-between">
+                            <!-- Top Header Content -->
+                             
+
+                            <!-- Top Header Content -->
+                            <div class="top-header-meta d-flex">
+                                <!-- Language Dropdown -->
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ***** Navbar Area ***** -->
+        <div class="alazea-main-menu" style="height: 110px;">
+            <div class="classy-nav-container breakpoint-off">
+                <div class="container">
+                    <!-- Menu -->
+                    <nav class="classy-navbar justify-content-between" id="alazeaNav">
+
+                        <!-- Nav Brand -->
+                        <a href="index.html" class="nav-brand"><img style="width: 90px; height: 90px;" src="new-img/logo-n.jpg" alt=""></a>
+
+                        <!-- Navbar Toggler -->
+                        <div class="classy-navbar-toggler">
+                            <span class="navbarToggler"><span></span><span></span><span></span></span>
+                        </div>
+
+                        <!-- Menu -->
+                        <div class="classy-menu">
+
+                            <!-- Close Button -->
+                            <div class="classycloseIcon">
+                                <div class="cross-wrap"><span class="top"></span><span class="bottom"></span></div>
+                            </div>
+
+                            <!-- Navbar Start -->
+                            <div class="classynav">
+                                <ul>
+                                    <li><a href="shop.html">Shop</a>
+                                        <ul class="dropdown">
+                                            <li><a href="shop.html">Shoes</a></li>
+                                            <li><a href="Merchandise.html">Merchandise</a></li>
+                                            <li><a href="ShoesSupplies.html">Shoe Supplies</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="subscriptions.html">Subscriptions</a></li>
+                                    <li><a href="order.html">Order Ahead</a>
+                                    <li><a href="app.html">Rewards & App</a>
+                                </ul>
+
+                              
+                            </div>
+                            <!-- Navbar End -->
+                        </div>
+                    </nav>
+
+                    <!-- Search Form -->
+                    <div class="search-form">
+                        <form action="#" method="get">
+                            <input type="search" name="search" id="search" placeholder="Type keywords &amp; press enter...">
+                            <button type="submit" class="d-none"></button>
+                        </form>
+                        <!-- Close Icon -->
+                        <div class="closeIcon"><i class="fa fa-times" aria-hidden="true"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ##### Header Area End ##### -->
+
+
+    <!-- ##### Hero Area Start ##### -->
+    <section class="hero-area">
+        <div class="hero-post-slides owl-carousel">
+
+            <!-- Single Hero Post -->
+            <div class="single-hero-post bg-overlay" style="height: 500px;">
+                <!-- Post Image -->
+                <div class="slide-img bg-img" style="background-image: url('new-img/hero.jpg');"></div>
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-12">
+                            <!-- Post Content -->
+                            <div class="hero-slides-content text-center">
+                                <div>
+                                    <h1 style="font-size: 3rem; letter-spacing: 2px; margin: 0; color: white;">Exclusive Sneaker Drops. Delivered Monthly.</h1>
+                                    <a href="#" style="display: inline-block; margin-top: 10px; padding: 10px 20px; color: white; border-bottom: 2px solid #00bcd4; text-decoration: none; font-weight: bold;">VIEW SUBSCRIPTIONS</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+    </section>
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 50vh; background-color: #041833; color: #ffffff; font-family: 'Arial', sans-serif; padding: 0 5%;">
+        <!-- Left Section: Image -->
+       
+        <!-- Right Section: Text Content -->
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+          <h1 style="font-size: 2em; margin-bottom: 10px; color: gold;">LIMITED COLLAB DROPS</h1>
+          <p style="font-size: 1em; margin-bottom: 30px; max-width: 80%; color: white;">
+            Step into exclusive sneaker collaborations crafted with artists, designers, and iconic brands. 
+Each monthly drop is limited, premium, and designed to stand out — delivered straight to your door.
+
+        </p>
+        
+          
+        </div>
+      </div>
+    <!-- Subscriptions Section -->
+    <section style="padding: 20px; background-color: #f9f9f9;">
+        <div style="text-align: center; margin-bottom: 20px;">
+            <button class="tab-button" onclick="showSubscriptions('all')">All</button>
+            <button class="tab-button" onclick="showSubscriptions('popular')">Popular</button>
+            <button class="tab-button" onclick="showSubscriptions('classic')">Classic Blends</button>
+            <button class="tab-button" onclick="showSubscriptions('collab')">Special Collaborations</button>
+        </div>
+        <div id="subscriptions-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+            <!-- Dynamic content will be inserted here -->
+        </div>
+    </section>
+    
+    <script>
+        // Data for subscriptions
+        const subscriptions = {
+  all: [
+    {
+      title: "Monthly Sneaker Drop",
+      price: "$49.99/month",
+      details: "A handpicked pair of trending sneakers delivered every month.",
+      image: "new-img/shoes/s1.png"
+    },
+    {
+      title: "Collector’s Box",
+      price: "$79.99/month",
+      details: "Premium and limited-edition sneakers curated for collectors.",
+      image: "new-img/shoes/s2.png"
+    },
+    {
+      title: "Collab Vault",
+      price: "$89.99/month",
+      details: "Exclusive collaboration sneakers you won’t find in stores.",
+      image: "new-img/shoes/ms1.png"
+    },
+    {
+      title: "Classic Street",
+      price: "$39.99/month",
+      details: "Timeless silhouettes built for everyday wear.",
+      image: "new-img/shoes/s3.png"
+    }
+  ],
+
+  popular: [
+    {
+      title: "Monthly Sneaker Drop",
+      price: "$49.99/month",
+      details: "A handpicked pair of trending sneakers delivered every month.",
+      image: "new-img/shoes/s1.png"
+    },
+    {
+      title: "Collector’s Box",
+      price: "$79.99/month",
+      details: "Premium and limited-edition sneakers curated for collectors.",
+      image: "new-img/shoes/s2.png"
+    }
+  ],
+
+  classic: [
+    {
+      title: "Classic Street",
+      price: "$39.99/month",
+      details: "Timeless silhouettes built for everyday wear.",
+      image: "new-img/shoes/s3.png"
+    }
+  ],
+
+  collab: [
+    {
+      title: "Collab Vault",
+      price: "$89.99/month",
+      details: "Limited-run sneakers from exclusive brand and artist collaborations.",
+      image: "new-img/shoes/ms1.png"
+    }
+  ]
+};
+
+    
+        // Function to update subscriptions content
+        function showSubscriptions(category) {
+            const container = document.getElementById("subscriptions-container");
+            container.innerHTML = ""; // Clear existing content
+            subscriptions[category].forEach((subscription, index) => {
+                const card = document.createElement("div");
+                card.style = "text-align: center; background: white; border: 1px solid #ddd; padding: 20px; border-radius: 5px; transition: transform 0.2s;";
+                card.innerHTML = `
+                    <img src="${subscription.image}" alt="${subscription.title}" style="max-width: 100%; border-radius: 5px;">
+                    <h2 style="font-size: 1.2rem; margin: 10px 0;">${subscription.title}</h2>
+                    <p style="font-size: 1rem; color: #333;">${subscription.price}</p>
+                    <p style="font-size: 0.9rem; color: #666;">${subscription.details}</p>
+                    <button id="openModal-${index}" class="buy-button" style="padding: 10px 20px; background-color: #00bcd4; color: white; border: none; border-radius: 5px; cursor: pointer;">Subscribe Now</button>
+                `;
+                container.appendChild(card);
+    
+                // Add event listener for dynamically created button
+                document.getElementById(`openModal-${index}`).addEventListener("click", function () {
+                    document.getElementById("subscriptionModal").style.display = "flex";
+                });
+            });
+        }
+    
+        // Load the "All" category by default
+        document.addEventListener("DOMContentLoaded", () => showSubscriptions("all"));
+    </script>
+    
+    <!-- Modal for Subscription -->
+    <div id="subscriptionModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <h2>Select Your Subscription</h2>
+            <p>Unlock exclusive sneaker drops and collaborations delivered monthly.</p>
+            <button class="buy-button" id="buyButton">Buy Subscription</button>
+        </div>
+    </div>
+    
+    <script>
+        // Close the modal
+        document.getElementById("closeModal").addEventListener("click", function () {
+            document.getElementById("subscriptionModal").style.display = "none";
+        });
+    
+        // Alert when the Buy button is clicked
+        document.getElementById("buyButton").addEventListener("click", function () {
+            alert("Subscription purchased successfully!");
+            document.getElementById("subscriptionModal").style.display = "none";
+        });
+    
+        // Close the modal if the user clicks outside it
+        window.addEventListener("click", function (event) {
+            const modal = document.getElementById("subscriptionModal");
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+    </script>
+    
+    <style>
+        .tab-button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background-color: #00bcd4;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .tab-button:hover {
+            background-color: #0198a1;
+        }
+        .subscribe-button:hover {
+            background-color: #01897b;
+        }
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+        .close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+    </style>
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 100vh; background-color: #041833; color: #ffffff; font-family: 'Arial', sans-serif; padding: 0 5%;">
+        <!-- Left Section: Image -->
+        <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+            <img src="new-img/shoes/s5.jpg" alt="Coffee Image" style="max-width: 100%; height: 500px; border-radius: 10px;">
+        </div>
+      
+        <!-- Right Section: Text Content -->
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+            <h1 style="font-size: 2em; margin-bottom: 10px; color: gold;">MORE WAYS TO INDULGE</h1>
+            <p style="font-size: 1em; margin-bottom: 30px; max-width: 80%; color: white;">
+                Not into subscriptions? Explore our limited sneaker drops and one-time releases available now.
+            </p>
+            <a href="shop.html" style="font-size: 1em; font-weight: bold; text-transform: uppercase; color: #ffffff; text-decoration: none; border: 2px solid #ffffff; padding: 10px 20px; transition: background-color 0.3s, color 0.3s;">
+Browse Sneakers
+            </a>
+        </div>
+    </div>
+    
+
+    
+     
+    
+    
+   <footer class="footer-area" style="background-image: linear-gradient(135deg, #dead84, #97704F, #714423, #2F1b12, #43392F);;">
+    <div class="main-footer-area">
+        <div class="container">
+            <div class="row justify-content-center"> <!-- Add this class to center the content -->
+                <div class="col-12 col-sm-6 col-lg-6">
+                    <div class="single-footer-widget">
+                        <div class="footer-logo mb-30">
+                            <a href="#"><img style="height: 100px; width: 100px;" src="new-img/logo-n.jpg" alt=""></a>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+    <p style="margin: 0; color: #b7b7b7;">
+        Have Questions? Contact Us
+    </p>
+
+    <p style="margin: 0; color: #b7b7b7;">
+        <span style="color: #ffffff;">Email:</span> sweetsoles@gmail.com
+    </p>
+
+    <div class="social-info" style="display: flex; align-items: center;">
+        <a href="https://www.instagram.com/thebrewbarnn/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#"
+           target="_blank"
+           style="display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid #b7b7b7; border-radius: 50%; color: #ffffff; text-decoration: none;">
+            <i class="fa fa-instagram" aria-hidden="true"></i>
+        </a>
+    </div>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    <style>
+        .footer-area {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 20px 0; /* Optional padding for spacing */
+        position: relative;
+    }
+    
+    .main-footer-area {
+        width: 100%;
+        max-width: 1200px; /* Optional: Controls max width of footer */
+    }
+    
+    .single-footer-widget {
+        text-align: center; /* Centers content inside the widget */
+    }
+    
+    .social-info a {
+        margin: 0 10px; /* Adjust spacing between social icons */
+    }
+    
+    </style>    
+
+    <!-- ##### All Javascript Files ##### -->
+    <!-- jQuery-2.2.4 js -->
+    <script src="js/jquery/jquery-2.2.4.min.js"></script>
+    <!-- Popper js -->
+    <script src="js/bootstrap/popper.min.js"></script>
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap/bootstrap.min.js"></script>
+    <!-- All Plugins js -->
+    <script src="js/plugins/plugins.js"></script>
+    <!-- Active js -->
+    <script src="js/active.js"></script>
+</body>
+
+</html>
